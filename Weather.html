@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>✨ WeatherWise - Beautiful Weather App</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="container">
+       
+        <div class="blob blob-1"></div>
+        <div class="blob blob-2"></div>
+        <div class="blob blob-3"></div>
+        
+        <div class="weather-app">
+            <div class="header">
+                <h1 class="gradient-text">WeatherWise</h1>
+                <p class="subtitle">Know Before You Go</p>
+            </div>
+            
+            <div class="search-section">
+                <div class="search-wrapper">
+                    <i class="fas fa-map-marker-alt location-icon"></i>
+                    <input type="text" id="city-input" placeholder="Search for a city..." autocomplete="off">
+                    <button id="search-btn">
+                        <i class="fas fa-search"></i>
+                        <span>Search</span>
+                    </button>
+                </div>
+                <button id="location-btn" class="location-btn">
+                    <i class="fas fa-crosshairs"></i>
+                    <span>Use My Location</span>
+                </button>
+            </div>
+
+            <div class="weather-card" id="weather-info">
+            
+                <div class="welcome-message">
+                    <i class="fas fa-sun sun-icon"></i>
+                    <h3>Welcome to WeatherWise</h3>
+                    <p>Search for a city to see the weather</p>
+                </div>
+            </div>
+
+            <div class="error-message" id="error-message"></div>
+
+            <div class="recent-searches" id="recent-searches" style="display: none;">
+                <h4><i class="fas fa-history"></i> Recent Searches</h4>
+                <div class="recent-list" id="recent-list"></div>
+            </div>
+
+            <div class="weather-fun-fact" id="fun-fact">
+              
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
